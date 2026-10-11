@@ -1,0 +1,50 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "schema": "lasdk.ui-excellence.config.v1",
+  "enabled": true,
+  "profiles": {
+    "UI_BASIC": {
+      "quality_floor": 84,
+      "min_concepts": 1
+    },
+    "UI_STANDARD": {
+      "quality_floor": 90,
+      "min_concepts": 2
+    },
+    "UI_ELEVATED": {
+      "quality_floor": 92,
+      "min_concepts": 3
+    },
+    "UI_REGULATED": {
+      "quality_floor": 90,
+      "min_concepts": 2
+    }
+  },
+  "review_lenses": [
+    "art-direction",
+    "usability-accessibility"
+  ],
+  "browser_evidence": {
+    "responsive": true,
+    "accessibility_for": [
+      "UI_ELEVATED",
+      "UI_REGULATED"
+    ],
+    "motion_frames": 6
+  },
+  "max_visual_repair_rounds": 3,
+  "concept_premortem_required": true,
+  "behavioral_oracles_required": true,
+  "allow_quality_floor_reduction": false,
+  "anti_slop_rules": [
+    "no generic gradient hero without product-specific meaning",
+    "no repeated equal-weight card wall as the default composition",
+    "no placeholder or filler copy",
+    "no random glassmorphism or arbitrary shadows",
+    "no icon soup or excessive pills",
+    "no decorative motion without visible state meaning",
+    "no cloning a named reference pixel-for-pixel"
+  ]
+}

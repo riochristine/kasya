@@ -1,0 +1,8 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "provider_mode": "local-cli",
+  "apply_by_owner": false,
+  "queue_to_run": false
+}

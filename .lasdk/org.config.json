@@ -1,0 +1,13 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "setup_mode": "solo",
+  "org_id": "unset",
+  "org_name": null,
+  "department_id": "unset",
+  "department_name": null,
+  "team_id": "unset",
+  "team_name": null,
+  "team_grouping_enabled": false
+}

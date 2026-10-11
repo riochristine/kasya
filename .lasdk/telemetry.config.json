@@ -1,0 +1,11 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "telemetry_mode": "local-only",
+  "canonical_format": "jsonl",
+  "local_base": ".lasdk/telemetry",
+  "write_then_upload": true,
+  "never_lose_on_s3_failure": true,
+  "telemetry_store": null
+}

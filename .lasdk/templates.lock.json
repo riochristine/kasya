@@ -1,0 +1,11 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "selected": [
+    "backend-worker",
+    "backend-critic",
+    "monitoring-viewer"
+  ],
+  "lock_note": "starter templates are deterministic + linted; customization is a separate reviewed step"
+}

@@ -1,0 +1,17 @@
+{
+  "jira_base_url": "",
+  "jira_project_key": "",
+  "confluence": {
+    "base_url": "",
+    "space_key": "",
+    "parent_page_id": ""
+  },
+  "bitbucket": {
+    "workspace": "",
+    "repo": ""
+  },
+  "resolved_from": {
+    "jira_base_url": "env:JIRA_BASE_URL",
+    "repo": "none"
+  }
+}

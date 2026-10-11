@@ -1,4 +1,4 @@
-# MVP Brief: Baon Runway
+# MVP Brief: Kasya
 
 ## 1. Product Goal
 Enable college students to pace their allowance across custom time cycles, optionally ring-fence savings, account for transit expenses on campus days, and maintain a dynamic, daily "safe-to-spend" runway that prevents mid-cycle financial depletion.

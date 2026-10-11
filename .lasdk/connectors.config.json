@@ -1,0 +1,47 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "team_env_file": ".env",
+  "connectors": [
+    {
+      "connector_id": "git",
+      "type": "git",
+      "risk_level": "low",
+      "timeout_ms": 15000,
+      "telemetry_required": true,
+      "allowed_actions": [
+        "ls-remote",
+        "fetch"
+      ],
+      "forbidden_actions": [
+        "write",
+        "delete",
+        "admin"
+      ],
+      "remote": null,
+      "auth": {
+        "type": "system-git"
+      }
+    },
+    {
+      "connector_id": "local-docs",
+      "type": "fs",
+      "risk_level": "low",
+      "timeout_ms": 15000,
+      "telemetry_required": true,
+      "allowed_actions": [
+        "read"
+      ],
+      "forbidden_actions": [
+        "write",
+        "delete",
+        "admin"
+      ],
+      "path": null,
+      "auth": {
+        "type": "none"
+      }
+    }
+  ]
+}

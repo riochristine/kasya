@@ -1,0 +1,11 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "mode": "static-local",
+  "refresh_seconds": 60,
+  "page_auto_refresh": false,
+  "output_path": ".lasdk/dashboard/index.html",
+  "include_role_views": true,
+  "requires_webserver": false
+}

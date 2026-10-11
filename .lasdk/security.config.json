@@ -1,0 +1,18 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "security_baseline": true,
+  "parked_features": {
+    "push_main": false,
+    "auto_merge": false,
+    "queue_to_run": false,
+    "provider_apply_by_owner": false,
+    "default_on_target_flags": false,
+    "distributed_execution": false
+  },
+  "cloud_egress_requires_policy": true,
+  "reviewer_write": false,
+  "store_raw_secrets": false,
+  "boundary_preserved": true
+}

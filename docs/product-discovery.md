@@ -1,9 +1,9 @@
-# Product Discovery: Baon Runway
+# Product Discovery: Kasya
 
 ## 1. Executive Summary & Problem Context
 * **[Individual discovery example]**: The initial discovery was informed by one PUP student’s experience pacing a monthly allowance across varying campus and home-day schedules. This involved deciding how much could be safely spent on meals and other daily needs while avoiding running short before the next allowance.
 * **[Assumption requiring validation]**: Whether the allowance pacing, transit variability, and budgeting challenges experienced by this individual student accurately reflect the broader population of PUP students or Filipino university students requires further empirical validation.
-* **[Confirmed product decision]**: The core product concept is **Baon Runway**, a forward-looking, schedule-aware daily spending runway planner designed to protect optional user-defined savings, account for transit expenses, and dynamically compute a daily safe-to-spend limit.
+* **[Confirmed product decision]**: The core product concept is **Kasya**, a forward-looking, schedule-aware daily spending runway planner designed to protect optional user-defined savings, account for transit expenses, and dynamically compute a daily safe-to-spend limit.
 
 ---
 

@@ -1,7 +1,7 @@
-# Architecture Proposal: Baon Runway
+# Architecture Proposal: Kasya
 
 > **STATUS: PROPOSED (NOT APPROVED)**
-> This document outlines candidate architectural foundations, data patterns, and technology tradeoffs for Baon Runway. Final selections remain subject to evaluation during planning and onboarding.
+> This document outlines candidate architectural foundations, data patterns, and technology tradeoffs for Kasya. Final selections remain subject to evaluation during planning and onboarding.
 
 ---
 

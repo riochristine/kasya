@@ -1,0 +1,10 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "local_node_id": "node-christine-rio-b9c72efe38c1",
+  "node_owner_id": "sha256:b6c781f59228",
+  "node_owner_email_mode": "hash",
+  "node_owner_display": "Christine Rio",
+  "attribution_required": true
+}

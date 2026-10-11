@@ -1,0 +1,12 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "workspace_id": "kasya",
+  "workspace_name": "kasya",
+  "repo_id": null,
+  "target_repo_path": "/home/riochristine/kasya",
+  "target_repo_remote": null,
+  "default_branch": "main",
+  "boundary": "target workspace is external — operated THROUGH LASDK, not part of LASDK core; not mutated during setup"
+}

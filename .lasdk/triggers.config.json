@@ -1,0 +1,17 @@
+{
+  "_generated_at": "2026-10-11T08:18:18.003Z",
+  "_generator": "lasdk-setup-wizard",
+  "_schema_version": "lasdk.adoption.v1",
+  "trigger_mode": "manual",
+  "manual": {
+    "enabled": true,
+    "produces": "queue-item/task-packet-proposal",
+    "auto_execute": false
+  },
+  "jira_poller": {
+    "enabled": false,
+    "project_key_env": null,
+    "poll_seconds": 300,
+    "note": "disabled by default; config stub only"
+  }
+}
