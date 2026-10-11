@@ -106,12 +106,15 @@ Enable college students to pace their allowance across custom time cycles, optio
 
 ---
 
-## 10. Open Product & Calculation Questions
-1. **Remaining Days Definition:** Does the "remaining days" divisor in the daily safe-to-spend formula include the current day as a whole day, an exclusive day, or a fractional day?
-2. **Commute Reserve Release Timing:** Exactly when is a campus day’s reserved commute fare released—at the start of the calendar day, dynamically as commute expenses are logged, or at the close of the day?
-3. **Commute Expense Interaction:** When an actual commute expense is logged on a campus day, how does it interact with the reserved commute pool so the fare is not double-counted against both the reserve and the daily operating limit?
-4. **Negative Safe-to-Spend Representation:** If cumulative overspending exceeds available operating capital, how should negative daily values be represented in the UI (e.g., clamped to ₱0.00 with an overdraft indicator vs. displayed as a signed negative amount)?
-5. **Centavo Remainder Distribution:** When dividing centavos across remaining days yields a fractional remainder (e.g., dividing ₱100.01 across 3 days leaves 1 centavo), how is the remainder allocated (e.g., assigned to today, assigned to the final day, or kept in a floating pool)?
-6. **Backdated Transactions:** How do backdated expenses (e.g., logging a Tuesday expense on Thursday) affect historical records versus the current day's active daily runway?
-7. **Cycle End-Date Lifecycle:** What happens when the current date passes the cycle's end date (e.g., does the cycle freeze, prompt for a review/closure summary, or transition automatically into a new cycle)?
-8. **Buffer Breach Policy:** If operating funds are exhausted, does the application allow an explicit action to draw from the savings reserve, or are operating funds strictly locked?
+## 10. Resolved Calculation Specifications
+
+The following calculation and lifecycle specifications have been formally resolved and approved. Complete decision rationale, calculation formulas, and UI behaviors are documented in [`docs/product-decisions.md`](./product-decisions.md).
+
+1. **Remaining Days Definition:** **Inclusive Whole Day (`(endDate - today) + 1`)**. Today always counts as 1 full day; on the final day, the divisor is `1`. Daily safe-to-spend tracks: `Today's Base Quota - Today's Logged Non-Commute Spending`.
+2. **Commute Reserve Release Timing:** **Day-Start Separation**. When evaluated on a campus day according to the user's local date, that day’s estimated transit cost is allocated to a dedicated **"Today's Commute Allowance"**, displaying separately from discretionary food allowance.
+3. **Commute Expense Interaction & Spillover:** **Direct Bucket Draw + Excess Spillover**. Commute expenses deduct strictly from today's commute allowance first (preventing double-counting against food). Unspent transit funds remain in the general operating ledger on subsequent days. Any transit overspend immediately reduces today's derived Safe-to-Spend limit.
+4. **Negative Safe-to-Spend Representation:** **Clamped to ₱0.00 with Deficit Warning Badge**. When today's quota or total operating capital is exceeded, the hero gauge clamps to **₱0.00**, accompanied by an alert badge showing the exact deficit (e.g., `Over budget by ₱70.00`). Depleted future days clamp to `₱0.00/day`.
+5. **Centavo Remainder Distribution:** **Natural Dynamic Absorption (Floor)**. `daily_target = floor(available_centavos / remaining_days)`. Remainder centavos stay in the active balance and absorb naturally day-by-day. On the final day (`remaining_days = 1`), 100% of remaining funds are allocated with zero remainder.
+6. **Backdated Transactions:** **Historical Audit Integrity + Live Runway Absorption**. Backdated expenses are timestamped under their actual calendar date in history. Remaining operating capital updates immediately, distributing the reduction across today and remaining cycle days. Historical campus days recalculate dynamically without assuming persisted buckets.
+7. **Cycle End-Date Lifecycle:** **Date-Derived Freeze + Review Summary & Setup Prompt**. When the user's local calendar date is past `endDate`, the cycle presents a completed summary screen displaying savings achieved and spending breakdown, prompting the user to start a new cycle with pre-filled rollover balances.
+8. **Buffer Breach Policy:** **Explicit Emergency Unlock with Intentional Friction**. Savings is strictly locked against routine expenses. In an emergency, the student can execute a deliberate, confirmed action to unlock funds from current protected savings to operating capital while preserving the original savings target for progress reporting.
